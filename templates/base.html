@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Giáo viên</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Portfolio Giáo viên</h1>
+        <nav>
+            <a href="/">Trang chủ</a>
+            <a href="/lectures">Bài giảng</a>
+            <a href="/videos">Video dạy học</a>
+            <a href="/resources">Tài liệu</a>
+            <a href="/contact">Liên hệ</a>
+        </nav>
+    </header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+        <p>© 2025 - Portfolio Giáo viên</p>
+    </footer>
+</body>
+</html>
