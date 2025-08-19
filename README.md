@@ -27,7 +27,7 @@ git init
 git add .
 git commit -m "Initial commit - Teacher Portfolio"
 git branch -M main
-git remote add origin https://github.com/<username>/teacher-portfolio.git
+git remote add origin https://github.com/Nguyen-Ngoc-Hung-HV/teacher-portfolio.git
 git push -u origin main
 ```
 
